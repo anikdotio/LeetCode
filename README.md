@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2559-count-vowel-strings-in-ranges](https://github.com/AnikKapat/LeetCode/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/AnikKapat/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2974-minimum-number-game](https://github.com/AnikKapat/LeetCode/tree/master/2974-minimum-number-game) |
+| [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/AnikKapat/LeetCode/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 ## Sorting
 |  |
 | ------- |
